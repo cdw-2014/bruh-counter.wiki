@@ -10,4 +10,6 @@ Now you can also use the following command with the proper quotation format to c
 
 The first quotation block is the question followed by the three options. The same format can be used with "-2" or "-4" flags.
 
-![Poll Example](https://imgur.com/a/dICnlIN)
+[Poll Example](https://imgur.com/a/dICnlIN)
+
+[Link to branch](https://github.com/cdw-2014/bruh-counter/tree/release/1.1)
