@@ -1,3 +1,17 @@
+# Release 1.2 - July 11, 2020
+
+New features:
+- Songs from YouTube can now be queued using the bruhplay command by entering the name of the video rather than the URL.
+- Music can now be paused and resumed using the 'bruhpause' and 'bruhresume' commands.
+
+For the time being, bruhsounds are disabled while bruhplay is in use. To use bruhsounds, you will have to use 'bruhstop' or manually disconnect the bot from the voice channel. This will clear the music queue.
+
+[Link to branch](https://github.com/cdw-2014/bruh-counter/tree/release/1.2)
+
+
+***
+
+
 # Release 1.1 - June 30, 2020
 
 Added support for enhanced polls with up to 4 options.
