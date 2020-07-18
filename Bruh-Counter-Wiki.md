@@ -4,3 +4,4 @@ The Bruh Counter Discord bot is developed for a private Discord server, so it ma
 
 - [Release Notes](https://github.com/cdw-2014/bruh-counter/wiki/Releases)
 - [Solutions to Problems](https://github.com/cdw-2014/bruh-counter/wiki/Solutions-to-Problems)
+- [How to Contribute (Diego)](https://github.com/cdw-2014/bruh-counter/wiki/How-to-contribute-(for-Diego))
