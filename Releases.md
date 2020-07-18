@@ -1,3 +1,20 @@
+# Release 1.3 - July 18, 2020
+
+New features:
+- Songs can be added to the start of the queue using the new bruhnext command. The song will play directly after the current song even if other songs have already been queued.
+- The bot is becoming slightly more sentiment in this release. It will express confusion whenever a long, rambling message is sent that makes little to no sense.
+
+Bug Fixes:
+- Before the bot would trigger if it finds "bruh" anywhere in a message, including links. This was changed so that it will no longer trigger unless the word is used by itself.
+
+While it doesn't effect bot usage, a test environment was also added in this release. This just means that WIP bot features can be tested with a different bot instance.
+
+[Link to branch](https://github.com/cdw-2014/bruh-counter/tree/release/1.3)
+
+
+***
+
+
 # Release 1.2 - July 11, 2020
 
 New features:
