@@ -1,3 +1,21 @@
+# Release 1.4 - July 21, 2020
+
+New features:
+- The recently played songs, the currently playing song, and the queued songs can be viewed using the bruhqueue command.
+- The songs listed in the bruhqueue output can now be saved to a playlist and played back later using the bruhplaylist command. For example: <code>bruhplaylist create MyPlaylist1</code> to save playlist, and <code>bruhplaylist MyPlaylist1</code> to play it.
+- Bruhvolume can be used by passing in a percentage from 0-100% or a floating point number from 0-1 as a parameter.
+
+Bug Fixes:
+- Fixed a bug causing the queue to not be cleared when bruhstop is used.
+
+For the time being, the bruhqueue command is optimized and may take several seconds to respond. This issue will be fixed in an upcoming release, and other song information such as length, time queued, and suggester will also be available.
+
+[Link to branch](https://github.com/cdw-2014/bruh-counter/tree/release/1.4)
+
+
+***
+
+
 # Release 1.3 - July 18, 2020
 
 New features:
